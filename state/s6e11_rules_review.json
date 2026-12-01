@@ -70,7 +70,7 @@
   "submission_allowed": false,
   "submission_limits": {
     "limited_by_total": false,
-    "num_allowed_now": 10,
+    "num_allowed_now": 100,
     "num_today": 0,
     "num_total": 0,
     "status": "success"

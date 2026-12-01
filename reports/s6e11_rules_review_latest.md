@@ -23,7 +23,7 @@
 - 数据清单查询：success；仅文件元信息，没有下载
 - 文件元信息：[{'name': 'sample_submission.csv', 'total_bytes': 8399564}, {'name': 'test.csv', 'total_bytes': 41068069}, {'name': 'train.csv', 'total_bytes': 98533176}]
 - 文件列表是否可能有下一页：False
-- 官方账户当下提交额度接口：{'status': 'success', 'num_today': 0, 'num_total': 0, 'num_allowed_now': 10, 'limited_by_total': False}
+- 官方账户当下提交额度接口：{'status': 'success', 'num_today': 0, 'num_total': 0, 'num_allowed_now': 100, 'limited_by_total': False}
 - 已有正式提交历史接口：{'status': 'success', 'visible_count_first_page': 0, 'has_any': False}
 
 ## 专属规则可核查片段（非完整法律文本）
