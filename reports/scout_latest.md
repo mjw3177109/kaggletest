@@ -1,31 +1,31 @@
 # Kaggle Auto Scientist — Scout Report
 
-Generated: `2026-11-30T11:35:37.329645+00:00`
+Generated: `2026-12-01T19:17:17.471035+00:00`
 
 Open candidates: **20**
 
 | Rank | Competition | Category | Deadline | Days left | Teams | Entered | Score |
 |---:|---|---|---|---:|---:|---|---:|
-| 1 | `the-pokemon-company-ptcg-ai-battle-challenge-playground` | Playground | 2027-01-08T23:59:59 | 39 | 897 | False | 85 |
-| 2 | `house-prices-advanced-regression-techniques` | Getting Started | 2030-01-01T00:00:00 | 1127 | 4731 | True | 80 |
-| 3 | `llm-classification-finetuning` | Getting Started | 2030-07-01T23:59:00 | 1309 | 342 | False | 70 |
-| 4 | `squares-in-squares` | Playground | 2027-07-18T23:59:00 | 230 | 2631 | False | 55 |
-| 5 | `contradictory-my-dear-watson` | Getting Started | 2030-07-01T23:59:00 | 1309 | 76 | False | 50 |
-| 6 | `store-sales-time-series-forecasting` | Getting Started | 2030-06-30T23:59:00 | 1308 | 862 | False | 50 |
-| 7 | `tpu-getting-started` | Getting Started | 2030-06-03T23:59:00 | 1281 | 84 | False | 50 |
-| 8 | `home-data-for-ml-course` | Getting Started | 2030-01-01T23:59:00 | 1128 | 3568 | False | 50 |
-| 9 | `spaceship-titanic` | Getting Started | 2030-01-01T00:00:00 | 1127 | 2233 | False | 50 |
-| 10 | `connectx` | Getting Started | 2030-01-01T00:00:00 | 1127 | 355 | True | 50 |
-| 11 | `nlp-getting-started` | Getting Started | 2030-01-01T00:00:00 | 1127 | 685 | True | 50 |
-| 12 | `digit-recognizer` | Getting Started | 2030-01-01T00:00:00 | 1127 | 1421 | False | 50 |
-| 13 | `titanic` | Getting Started | 2030-01-01T00:00:00 | 1127 | 10897 | True | 45 |
-| 14 | `santa-2026` | Featured | 2027-01-28T23:59:00 | 59 | 3741 | False | 45 |
-| 15 | `google-verifiable-quantum-circuit-compilation` | Featured | 2027-01-20T23:59:00 | 51 | 3966 | False | 45 |
-| 16 | `nfl-big-data-bowl-2027` | Featured | 2027-01-06T23:59:00 | 37 | 813 | False | 45 |
-| 17 | `physical-engineerings-last-exam` | Featured | 2027-01-05T23:59:59 | 36 | 132 | False | 45 |
-| 18 | `gemma-4-developer-agent` | Featured | 2026-12-02T23:59:00 | 2 | 7112 | False | 33 |
-| 19 | `generalist-gaming-agent` | Research | 2027-03-01T23:59:00 | 91 | 740 | False | 30 |
-| 20 | `name-that-llm` | Featured | 2027-01-14T23:59:00.817000 | 45 | 7500 | False | 30 |
+| 1 | `the-pokemon-company-ptcg-ai-battle-challenge-playground` | Playground | 2027-01-08T23:59:59 | 38 | 912 | False | 85 |
+| 2 | `playground-series-s6e12` | Playground | 2026-12-31T23:59:00 | 30 | 221 | False | 85 |
+| 3 | `house-prices-advanced-regression-techniques` | Getting Started | 2030-01-01T00:00:00 | 1126 | 4715 | True | 80 |
+| 4 | `llm-classification-finetuning` | Getting Started | 2030-07-01T23:59:00 | 1308 | 352 | False | 70 |
+| 5 | `squares-in-squares` | Playground | 2027-07-18T23:59:00 | 229 | 2672 | False | 55 |
+| 6 | `contradictory-my-dear-watson` | Getting Started | 2030-07-01T23:59:00 | 1308 | 76 | False | 50 |
+| 7 | `store-sales-time-series-forecasting` | Getting Started | 2030-06-30T23:59:00 | 1307 | 900 | False | 50 |
+| 8 | `tpu-getting-started` | Getting Started | 2030-06-03T23:59:00 | 1280 | 86 | False | 50 |
+| 9 | `home-data-for-ml-course` | Getting Started | 2030-01-01T23:59:00 | 1127 | 3555 | False | 50 |
+| 10 | `spaceship-titanic` | Getting Started | 2030-01-01T00:00:00 | 1126 | 2255 | False | 50 |
+| 11 | `connectx` | Getting Started | 2030-01-01T00:00:00 | 1126 | 355 | True | 50 |
+| 12 | `nlp-getting-started` | Getting Started | 2030-01-01T00:00:00 | 1126 | 699 | True | 50 |
+| 13 | `digit-recognizer` | Getting Started | 2030-01-01T00:00:00 | 1126 | 1449 | False | 50 |
+| 14 | `titanic` | Getting Started | 2030-01-01T00:00:00 | 1126 | 10968 | True | 45 |
+| 15 | `santa-2026` | Featured | 2027-01-28T23:59:00 | 58 | 3961 | False | 45 |
+| 16 | `google-verifiable-quantum-circuit-compilation` | Featured | 2027-01-20T23:59:00 | 50 | 4024 | False | 45 |
+| 17 | `nfl-big-data-bowl-2027` | Featured | 2027-01-06T23:59:00 | 36 | 842 | False | 45 |
+| 18 | `physical-engineerings-last-exam` | Featured | 2027-01-05T23:59:59 | 35 | 146 | False | 45 |
+| 19 | `generalist-gaming-agent` | Research | 2027-03-01T23:59:00 | 90 | 859 | False | 30 |
+| 20 | `name-that-llm` | Featured | 2027-01-14T23:59:00.817000 | 44 | 7651 | False | 30 |
 
 ## Safety
 
