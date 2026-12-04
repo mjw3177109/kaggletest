@@ -1,11 +1,11 @@
 {
   "competition": "connectx",
-  "checked_at": "2026-12-04T10:22:26.789972+00:00",
+  "checked_at": "2026-12-04T15:19:27.164430+00:00",
   "ranking_type": "Public",
   "rank": null,
   "rank_verified": false,
   "rank_source": "no_public_rank",
-  "ranked_teams": 361,
+  "ranked_teams": 359,
   "score": null,
   "warnings": [
     "Public leaderboard lookup unavailable: No full leaderboard CSV downloaded from Kaggle"
