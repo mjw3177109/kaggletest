@@ -7,7 +7,7 @@
 - **当前 Public 排名：官方排名暂未核实**
 - 已识别排行榜队伍数：356
 - 排名数据源：no_public_rank
-- 最近核验 UTC：2026-12-06T17:16:47.385991+00:00
+- 最近核验 UTC：2026-12-06T18:12:18.102234+00:00
 - 官方榜：https://www.kaggle.com/competitions/connectx/leaderboard
 
 注意：公开榜名次会随着其他人提交而变化。比赛结束后需另行确认 Private 榜最终排名和领奖资格。
