@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:52:57.065082+00:00",
+  "generated_at": "2026-12-10T16:52:26.878427+00:00",
   "agent": {
     "name": "Kaggle Auto Scientist",
     "version": "V2.3",
@@ -12,11 +12,11 @@
       "deadline": "2027-01-08T23:59:59",
       "category": "Playground",
       "reward": "Swag",
-      "teamCount": 1004,
+      "teamCount": 1013,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "the-pokemon-company-ptcg-ai-battle-challenge-playground",
-      "daysRemaining": 30,
+      "daysRemaining": 29,
       "score": 85
     },
     {
@@ -24,11 +24,11 @@
       "deadline": "2026-12-31T23:59:00",
       "category": "Playground",
       "reward": "3 Swag",
-      "teamCount": 1235,
+      "teamCount": 1367,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "playground-series-s6e12",
-      "daysRemaining": 22,
+      "daysRemaining": 21,
       "score": 85
     },
     {
@@ -36,11 +36,11 @@
       "deadline": "2030-01-01T00:00:00",
       "category": "Getting Started",
       "reward": "Knowledge",
-      "teamCount": 4605,
+      "teamCount": 4655,
       "userHasEntered": true,
       "userRank": 0,
       "slug": "house-prices-advanced-regression-techniques",
-      "daysRemaining": 1118,
+      "daysRemaining": 1117,
       "score": 80
     },
     {
@@ -48,11 +48,11 @@
       "deadline": "2030-07-01T23:59:00",
       "category": "Getting Started",
       "reward": "Knowledge",
-      "teamCount": 410,
+      "teamCount": 416,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "llm-classification-finetuning",
-      "daysRemaining": 1300,
+      "daysRemaining": 1299,
       "score": 70
     },
     {
@@ -60,11 +60,11 @@
       "deadline": "2027-07-18T23:59:00",
       "category": "Playground",
       "reward": "50,000 Usd",
-      "teamCount": 2943,
+      "teamCount": 2981,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "squares-in-squares",
-      "daysRemaining": 221,
+      "daysRemaining": 220,
       "score": 55
     },
     {
@@ -72,11 +72,11 @@
       "deadline": "2030-07-01T23:59:00",
       "category": "Getting Started",
       "reward": "Knowledge",
-      "teamCount": 81,
+      "teamCount": 83,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "contradictory-my-dear-watson",
-      "daysRemaining": 1300,
+      "daysRemaining": 1299,
       "score": 50
     },
     {
@@ -84,11 +84,11 @@
       "deadline": "2030-06-30T23:59:00",
       "category": "Getting Started",
       "reward": "Knowledge",
-      "teamCount": 1224,
+      "teamCount": 1300,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "store-sales-time-series-forecasting",
-      "daysRemaining": 1299,
+      "daysRemaining": 1298,
       "score": 50
     },
     {
@@ -96,11 +96,11 @@
       "deadline": "2030-06-03T23:59:00",
       "category": "Getting Started",
       "reward": "Knowledge",
-      "teamCount": 95,
+      "teamCount": 97,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "tpu-getting-started",
-      "daysRemaining": 1272,
+      "daysRemaining": 1271,
       "score": 50
     },
     {
@@ -108,11 +108,11 @@
       "deadline": "2030-01-01T23:59:00",
       "category": "Getting Started",
       "reward": "Knowledge",
-      "teamCount": 3514,
+      "teamCount": 3539,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "home-data-for-ml-course",
-      "daysRemaining": 1119,
+      "daysRemaining": 1118,
       "score": 50
     },
     {
@@ -120,11 +120,11 @@
       "deadline": "2030-01-01T00:00:00",
       "category": "Getting Started",
       "reward": "Knowledge",
-      "teamCount": 2377,
+      "teamCount": 2387,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "spaceship-titanic",
-      "daysRemaining": 1118,
+      "daysRemaining": 1117,
       "score": 50
     },
     {
@@ -132,11 +132,11 @@
       "deadline": "2030-01-01T00:00:00",
       "category": "Getting Started",
       "reward": "Knowledge",
-      "teamCount": 369,
+      "teamCount": 374,
       "userHasEntered": true,
       "userRank": 0,
       "slug": "connectx",
-      "daysRemaining": 1118,
+      "daysRemaining": 1117,
       "score": 50
     },
     {
@@ -144,11 +144,11 @@
       "deadline": "2030-01-01T00:00:00",
       "category": "Getting Started",
       "reward": "Knowledge",
-      "teamCount": 743,
+      "teamCount": 752,
       "userHasEntered": true,
       "userRank": 0,
       "slug": "nlp-getting-started",
-      "daysRemaining": 1118,
+      "daysRemaining": 1117,
       "score": 50
     },
     {
@@ -156,11 +156,11 @@
       "deadline": "2030-01-01T00:00:00",
       "category": "Getting Started",
       "reward": "Knowledge",
-      "teamCount": 1563,
+      "teamCount": 1566,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "digit-recognizer",
-      "daysRemaining": 1118,
+      "daysRemaining": 1117,
       "score": 50
     },
     {
@@ -168,11 +168,11 @@
       "deadline": "2030-01-01T00:00:00",
       "category": "Getting Started",
       "reward": "Knowledge",
-      "teamCount": 11189,
+      "teamCount": 11212,
       "userHasEntered": true,
       "userRank": 0,
       "slug": "titanic",
-      "daysRemaining": 1118,
+      "daysRemaining": 1117,
       "score": 45
     },
     {
@@ -184,7 +184,7 @@
       "userHasEntered": false,
       "userRank": 0,
       "slug": "5-day-ai-evaluation-intensive-course-with-google",
-      "daysRemaining": 50,
+      "daysRemaining": 49,
       "score": 45
     },
     {
@@ -192,11 +192,11 @@
       "deadline": "2027-01-20T23:59:00",
       "category": "Featured",
       "reward": "150,000 Usd",
-      "teamCount": 4496,
+      "teamCount": 4554,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "google-verifiable-quantum-circuit-compilation",
-      "daysRemaining": 42,
+      "daysRemaining": 41,
       "score": 45
     },
     {
@@ -204,11 +204,11 @@
       "deadline": "2027-01-06T23:59:00",
       "category": "Featured",
       "reward": "100,000 Usd",
-      "teamCount": 988,
+      "teamCount": 1004,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "nfl-big-data-bowl-2027",
-      "daysRemaining": 28,
+      "daysRemaining": 27,
       "score": 45
     },
     {
@@ -216,11 +216,11 @@
       "deadline": "2027-01-05T23:59:59",
       "category": "Featured",
       "reward": "400,000 Usd",
-      "teamCount": 220,
+      "teamCount": 227,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "physical-engineerings-last-exam",
-      "daysRemaining": 27,
+      "daysRemaining": 26,
       "score": 45
     },
     {
@@ -228,11 +228,11 @@
       "deadline": "2027-01-28T23:59:00",
       "category": "Featured",
       "reward": "50,000 Usd",
-      "teamCount": 5195,
+      "teamCount": 5338,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "santa-2026",
-      "daysRemaining": 50,
+      "daysRemaining": 49,
       "score": 40
     },
     {
@@ -240,11 +240,11 @@
       "deadline": "2027-03-01T23:59:00",
       "category": "Research",
       "reward": "50,000 Usd",
-      "teamCount": 2163,
+      "teamCount": 2279,
       "userHasEntered": false,
       "userRank": 0,
       "slug": "generalist-gaming-agent",
-      "daysRemaining": 82,
+      "daysRemaining": 81,
       "score": 30
     }
   ]
