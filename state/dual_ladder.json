@@ -1,7 +1,7 @@
 {
   "version": "V2.4 ladder",
   "active_competition": "connectx",
-  "updated_at": "2026-12-18T00:48:55.935506+00:00",
+  "updated_at": "2026-12-18T02:30:44.044831+00:00",
   "public_rank_verified": false,
   "status": "monitoring_deadline",
   "warning": "Rank unknown; independently monitoring the verified final submission deadline.",
@@ -18,12 +18,12 @@
   "rank": null,
   "active_deadline": "2030-01-01T00:00:00+00:00",
   "deadline_source": "Kaggle competitions list",
-  "hours_to_deadline": 26639.18,
+  "hours_to_deadline": 26637.49,
   "handoff_reasons": [],
   "next_competition": null,
   "next_training_enabled": false,
   "rank_source": "no_public_rank",
-  "rank_checked_at": "2026-12-18T00:48:52.948569+00:00",
+  "rank_checked_at": "2026-12-18T02:30:40.559957+00:00",
   "ranked_teams": 362,
   "latest_scored_submission": null,
   "last_handoff": {
