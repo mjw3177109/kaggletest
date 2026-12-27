@@ -1,19 +1,19 @@
 # Kaggle Auto Scientist｜GPU+TPU 双线冲榜与截止期自动换赛
 
-- 检查时间：2026-12-27T14:01:58.492980+00:00
+- 检查时间：2026-12-27T17:08:40.522791+00:00
 - 当前比赛：connectx
 - Kaggle 官方公开榜名次：暂时无法确认
 - 是否有有效排名证据：False
-- 官方排行榜队伍数：364
+- 官方排行榜队伍数：365
 - 排名数据源：no_public_rank
-- 排名最后核验：2026-12-27T14:01:53.788947+00:00
+- 排名最后核验：2026-12-27T17:08:37.174320+00:00
 - 最新已提交 Public LB：暂无
 - GPU：complete；https://www.kaggle.com/code/mjw3177109/kas-v23-gpu-playground-series-s6e10
 - TPU：skipped_no_cv_gain；https://www.kaggle.com/code/mjw3177109/kas-v23-tpu-playground-series-s6e10
 - 换赛阶段：monitoring_deadline
 - 当前比赛最终截止：2030-01-01T00:00:00+00:00
 - 截止时间证据：Kaggle competitions list
-- 距离截止（小时）：26409.97
+- 距离截止（小时）：26406.86
 - 已触发换赛条件：[]
 
 ## 转换规则
